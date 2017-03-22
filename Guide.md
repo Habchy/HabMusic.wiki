@@ -1,4 +1,4 @@
-## ![HabMusic Logo](https://i.imgur.com/B4CrHdG.png)HabMusic Commands:
+## ![HabMusic Logo](https://i.imgur.com/B4CrHdG.png) HabMusic Commands:
 
 **Remember the bot prefix is >h do not forget that when doing commands.**
 
