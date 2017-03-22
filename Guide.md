@@ -56,6 +56,6 @@
 
 --------------------------------------------------------------
 
-For additional help, contact Habchy#1665 on Discord or [@Habchy77](twitter.com/habchy77) on Twitter.
+For additional help, contact Habchy#1665 on Discord or [@Habchy77](https://twitter.com/habchy77) on Twitter.
 
 For a quick guide type >hhelp in your server!
