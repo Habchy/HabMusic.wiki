@@ -10,9 +10,9 @@
 
 --------------------------------------------------------------
 
-  Music:
+# Music:
   
-(These commands can mostly be done by anyone)
+**(These commands can mostly be done by anyone)**
 
 >hnowplaying - shows the song that is currently playing
 
@@ -30,9 +30,9 @@
 
 --------------------------------------------------------------
 
-  DJ:
+# DJ:
   
-(To these commands you need the DJ role the server Adminstrator has assigned)
+**(To these commands you need the DJ role the server Administrator has assigned)**
 
 >hforceskip - skips the current song
 
@@ -44,9 +44,9 @@
 
 --------------------------------------------------------------
 
-  Admin:
+# Admin:
   
-(To these commands you need Administrator on the server you are doing them)
+**(To these commands you need Administrator on the server you are doing them)**
 
 >hsetdj <rolename|NONE> - sets the DJ role for certain music commands
 
