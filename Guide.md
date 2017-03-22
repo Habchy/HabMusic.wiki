@@ -17,15 +17,13 @@
 --------------------------------------------------------------
 +  DJ:
 +(To these commands you need the DJ role the server Adminstrator has assigned)
-
 +>hforceskip - skips the current song
 +>hskipto <position> - skips to the current song
 +>hstop - stops the current song and clears the queue
 +>hvolume [0-150] - sets or shows volume
 --------------------------------------------------------------
-+ Admin:
-+(To these commands you need Administrator on the server you are doing them)
-
+ Admin:
+(To these commands you need Administrator on the server you are doing them)
 >hsetdj <rolename|NONE> - sets the DJ role for certain music commands
 >hsettc <channel|NONE> - sets the text channel for music commands
 >hsetvc <channel|NONE> - sets the voice channel for playing music
