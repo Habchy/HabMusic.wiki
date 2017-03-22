@@ -26,8 +26,8 @@
 + Admin:
 +(To these commands you need Administrator on the server you are doing them)
 
-+>hsetdj <rolename|NONE> - sets the DJ role for certain music commands
-+>hsettc <channel|NONE> - sets the text channel for music commands
-+>hsetvc <channel|NONE> - sets the voice channel for playing music
+>hsetdj <rolename|NONE> - sets the DJ role for certain music commands
+>hsettc <channel|NONE> - sets the text channel for music commands
+>hsetvc <channel|NONE> - sets the voice channel for playing music
 --------------------------------------------------------------
-+For additional help, contact Habchy#1665 on Discord or [@Habchy77](twitter.com/habchy77) on Twitter.
+For additional help, contact Habchy#1665 on Discord or [@Habchy77](twitter.com/habchy77) on Twitter.
