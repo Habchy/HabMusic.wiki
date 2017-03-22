@@ -1,2 +1,1 @@
-**Remember that these commands use the prefix >h**
-Header 1,###
+**The guide is being rewritten message the bot >hhelp for a temporary mini guide.**
