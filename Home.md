@@ -1,4 +1,4 @@
-![HabMusic Logo](https://i.imgur.com/B4CrHdG.png) **Welcome to the HabMusic wiki** ![HabMusic Logo](https://i.imgur.com/B4CrHdG.png)
+![HabMusic Logo](https://i.imgur.com/B4CrHdG.png) **Welcome to the HabMusic Wiki** ![HabMusic Logo](https://i.imgur.com/B4CrHdG.png)
 
 Thank You for using the MusicBot (HabMusic) made by Habchy!
 
