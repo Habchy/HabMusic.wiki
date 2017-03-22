@@ -1,1 +1,1 @@
-**The guide is being rewritten message the bot >hhelp for a temporary mini guide.**
+Header 1,##
