@@ -4,6 +4,10 @@
 
 **For a quick guide type >hhelp in your server!**
 
+--------------------------------------------------------------
+
+# Info:
+
 >about - shows info about the bot
 
 >ping - checks the bot's latency/speed
