@@ -48,6 +48,16 @@
 
 >volume [0-150] - sets or shows volume
 
+**To ensure the best DJ Role set up please do the following:**
+
+>Create a role called DJ
+
+>This role has to has access to the designated text channel you set the bot in.
+
+>Do the following command, **>hsetdj DJ**
+
+>To check if you set this up correct, please do **>hsettings** and the DJ role should be **DJ**
+
 --------------------------------------------------------------
 
 # Admin:
