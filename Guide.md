@@ -1,12 +1,13 @@
 ## ![HabMusic Logo](https://i.imgur.com/B4CrHdG.png) HabMusic Commands:
 
 **Remember the bot prefix is >h do not forget that when doing commands.**
+**For a quick guide type >hhelp in your server!**
 
->habout - shows info about the bot
+>about - shows info about the bot
 
->hping - checks the bot's latency/speed
+>ping - checks the bot's latency/speed
 
->hsettings - shows the bots settings for the current server
+>settings - shows the bots settings for the current server
 
 --------------------------------------------------------------
 
@@ -14,19 +15,19 @@
   
 **(These commands can mostly be done by anyone)**
 
->hnowplaying - shows the song that is currently playing
+>nowplaying - shows the song that is currently playing
 
->hplay <title|URL> - plays the provided song
+>play <title|URL> - plays the provided song
 
->hqueue [pagenum] - shows the current queue
+>queue [pagenum] - shows the current queue
 
->hremove <position> - removes a song from the queue
+>remove <position> - removes a song from the queue
 
->hsearch <query> - searches YouTube for a provided query
+>search <query> - searches YouTube for a provided query
 
->hshuffle - shuffles songs you have added
+>shuffle - shuffles songs you have added
 
->hskip - votes to skip the current song
+>skip - votes to skip the current song
 
 --------------------------------------------------------------
 
@@ -34,13 +35,13 @@
   
 **(To these commands you need the DJ role the server Administrator has assigned)**
 
->hforceskip - skips the current song
+>forceskip - skips the current song
 
->hskipto <position> - skips to the current song
+>skipto <position> - skips to the current song
 
->hstop - stops the current song and clears the queue
+>stop - stops the current song and clears the queue
 
->hvolume [0-150] - sets or shows volume
+>volume [0-150] - sets or shows volume
 
 --------------------------------------------------------------
 
@@ -48,14 +49,12 @@
   
 **(To these commands you need Administrator on the server you are doing them)**
 
->hsetdj <rolename|NONE> - sets the DJ role for certain music commands
+>setdj <rolename|NONE> - sets the DJ role for certain music commands
 
->hsettc <channel|NONE> - sets the text channel for music commands
+>settc <channel|NONE> - sets the text channel for music commands
 
->hsetvc <channel|NONE> - sets the voice channel for playing music
+>setvc <channel|NONE> - sets the voice channel for playing music
 
 --------------------------------------------------------------
 
 For additional help, contact **Habchy#1665** on Discord or [@Habchy77](https://twitter.com/habchy77) on Twitter.
-
-For a quick guide type >hhelp in your server!
