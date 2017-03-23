@@ -1,6 +1,7 @@
 ## ![HabMusic Logo](https://i.imgur.com/B4CrHdG.png) HabMusic Commands:
 
 **Remember the bot prefix is >h do not forget that when doing commands.**
+
 **For a quick guide type >hhelp in your server!**
 
 >about - shows info about the bot
