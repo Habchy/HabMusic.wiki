@@ -1,1 +1,3 @@
-![HabMusic Promotion](https://i.imgur.com/jAW1ayb.png)
+Want to code bots yourself?
+
+Check out this [page](https://github.com/Habchy/BasicBot)!
